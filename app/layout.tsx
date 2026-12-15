@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { siteTitle } from "@/lib/portfolio";
+import "@fontsource/gaegu/700.css";
+import "@fontsource/gowun-batang/700.css";
+import "@fontsource/gowun-dodum/400.css";
 import "./globals.css";
 
 export const metadata: Metadata = {

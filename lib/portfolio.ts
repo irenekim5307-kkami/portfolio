@@ -5,7 +5,7 @@ export const categories = [
   { id: "skills", label: "보유 기술", icon: "✧", help: "할 수 있는 기술을 적고, 사용해 본 경험이 있다면 덧붙여 주세요." },
   { id: "volunteering", label: "봉사 활동", icon: "✿", help: "언제, 어떤 활동을 했고 무엇을 느꼈는지 적어 주세요." },
   { id: "clubs", label: "동아리 활동", icon: "◎", help: "동아리 이름과 내가 맡은 역할이나 해 본 일을 적어 주세요." },
-  { id: "works", label: "작품", icon: "▧", help: "작품 이름, 만든 이유, 사용한 도구를 적고 사진을 붙여 보세요." },
+  { id: "works", label: "미술 작품", icon: "▧", help: "작품 제목과 만든 이야기를 적고, 작품 사진을 올려 보세요." },
 ] as const;
 
 export type Category = (typeof categories)[number]["id"];
